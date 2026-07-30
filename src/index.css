@@ -4,25 +4,195 @@
     padding: 0;
     box-sizing: border-box;
 }
-:root{
-    --primary: #22427a;
-    --accent: #f0950ce0;
+:root {
+    --primary: #1B4F72;
+    --accent: #F18F01;
     --text: #2C3E50;
-    --light: #FFFFFF;
-    --white: #ffffff;
+    --light: #F4F6F8;
+    --white: #FFFFFF;
     --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
 }
- 
-body{
+/* 3. Dark Mode Global Overrides */
+body[data-theme="dark"] {
+    background: #121212;
+    color: #f5f5f5;
+}
+/* Header */
+body[data-theme="dark"] .site-header,
+body[data-theme="dark"] .navbar {
+    background: #1a1a1a;
+}
+
+
+/* Navigation Links */
+body[data-theme="dark"] .nav-links a {
+    color: #ffffff;
+}
+
+
+body[data-theme="dark"] .nav-links a:hover,
+body[data-theme="dark"] .nav-links a.active {
+    color: #F18F01;
+}
+
+
+/* Logo */
+body[data-theme="dark"] .logo {
+    color: #ffffff;
+}
+
+
+/* Hero */
+body[data-theme="dark"] .hero-section {
+    background: linear-gradient(135deg, #111827, #1f2937);
+}
+
+
+/* Highlight */
+body[data-theme="dark"] .highlight {
+    color: #F18F01;
+}
+
+
+/* About */
+body[data-theme="dark"] .about-section {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+
+/* Skills */
+body[data-theme="dark"] .skills-section {
+    background: #181818;
+}
+
+
+body[data-theme="dark"] .skill-item {
+    background: #242424;
+    color: #ffffff;
+    border-color: #F18F01;
+}
+
+/* GitHub Stats Dark */
+body[data-theme="dark"] .github-stats {
+    background: #1f2937;
+    color: #ffffff;
+    border: 1px solid #374151;
+}
+
+/* Skill Cards Dark */
+body[data-theme="dark"] .skill-card {
+    background: #1f2937;
+    border: 1px solid #374151;
+    color: #ffffff;
+}
+body[data-theme="dark"] .skill-name { color: #ffffff; }
+body[data-theme="dark"] .skill-level { color: #F18F01; }
+
+/* Projects */
+body[data-theme="dark"] .projects-section {
+    background: #121212;
+}
+
+
+body[data-theme="dark"] .project-card {
+    background: #242424;
+    color: #ffffff;
+    box-shadow: 0 5px 20px rgba(255,255,255,0.08);
+}
+
+
+body[data-theme="dark"] .project-card h3,
+body[data-theme="dark"] .project-card p {
+    color: #ffffff;
+}
+
+
+/* Tags */
+body[data-theme="dark"] .tag {
+    background: #F18F01;
+    color: #ffffff;
+}
+
+
+/* Contact */
+body[data-theme="dark"] .contact-section {
+    background: #181818;
+}
+
+
+/* Form */
+body[data-theme="dark"] input,
+body[data-theme="dark"] textarea {
+    background: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+
+body[data-theme="dark"] input::placeholder,
+body[data-theme="dark"] textarea::placeholder {
+    color: #bdbdbd;
+}
+
+
+body[data-theme="dark"] label {
+    color: #ffffff;
+}
+
+
+/* Buttons */
+body[data-theme="dark"] .btn-primary {
+    background: #F18F01;
+    color: #ffffff;
+}
+
+
+body[data-theme="dark"] .btn-secondary {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+
+body[data-theme="dark"] .btn-secondary:hover {
+    background: #ffffff;
+    color: #121212;
+}
+
+
+/* Footer */
+body[data-theme="dark"] .site-footer {
+    background: #1a1a1a;
+    color: #cccccc;
+}
+
+
+body[data-theme="dark"] .site-footer a {
+    color: #ffffff;
+}
+
+
+body[data-theme="dark"] .site-footer a:hover {
+    color: #F18F01;
+}
+
+
+/* Theme Button */
+body[data-theme="dark"] .theme-toggle {
+    background: #333333;
+    color: #ffffff;
+    border: 1px solid #666666;
+}
+body {
     font-family: var(--font-main);
     color: var(--text);
     line-height: 1.6;
-    background-color: var(--light);
+    background-color: var(--white);
 }
 
- 
 /* BUTTON */
- 
+
 .btn {
 display: inline-block;
 padding: 12px 28px;
@@ -34,27 +204,25 @@ cursor: pointer;
 border: 2px solid transparent;
 transition: all 0.3s ease;
 }
- 
+
 .btn-primary {
 background: var(--accent);
 color: var(--white);
 }
- 
+
 .btn-primary:hover {
 background: transparent;
 color: var(--accent);
 border-color: var(--accent);
 }
- 
+
 .btn-secondary {
 background: transparent;
 color: var(--white);
 border-color: var(--white);
 }
- 
+
 .btn-secondary:hover {
 background: var(--white);
 color: var(--primary);
 }
- 
- 
