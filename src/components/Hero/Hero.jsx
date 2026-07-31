@@ -16,7 +16,7 @@ function Hero() {
         <section className="hero-section">
             <div className="hero-content">
                 <h1>{greeting}, I'm <span className="highlight">Dushyanth</span> 👋</h1>
-                <p className="tagline">I build beautiful, fast, accessible websites.</p>
+                <p className="tagline"> I'am a Computer Science student passionate about building responsive web applications and learning modern technologies.</p>
                 
                 <div className="hero-buttons">
                     <Link to="/projects" className="btn btn-primary">View My Work</Link>
