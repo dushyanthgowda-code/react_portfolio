@@ -8,14 +8,14 @@ function getGreeting() {
     if (hour < 17) return 'Good Afternoon';
     return 'Good Evening';
 }
-//check commit
+
 function Hero() {
     const greeting = getGreeting();
 
     return (
         <section className="hero-section">
             <div className="hero-content">
-                <h1>{greeting}, I'm <span className="highlight"> Dushyanth Gowda</span> 👋</h1>
+                <h1>{greeting}, I'm <span className="highlight">Dushyanth</span> 👋</h1>
                 <p className="tagline">I build beautiful, fast, accessible websites.</p>
                 
                 <div className="hero-buttons">
