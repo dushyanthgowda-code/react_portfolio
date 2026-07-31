@@ -1,4 +1,4 @@
- import React from 'react'
+import React from 'react'
 import'./SkillCard.css'
 function SkillCard({name, level, icon}) {
     const levelPercent = {Beginner: 33, Intermediate: 66, Advanced: 90}
