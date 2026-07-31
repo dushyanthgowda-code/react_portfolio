@@ -8,7 +8,7 @@ function getGreeting() {
     if (hour < 17) return 'Good Afternoon';
     return 'Good Evening';
 }
-
+//check commit
 function Hero() {
     const greeting = getGreeting();
 
